@@ -1,0 +1,38 @@
+:root{
+    --color-verde: #123524;
+    --color-verde-2: #096e3e;
+    
+    --color-rojo: #b82032;
+    --color-rojo-2: #640f19;
+    
+    --color-dorado: #d4af37;
+    --color-crema: #f8f5e9;
+}
+
+nav{
+    color: var(--color-crema);
+    background: linear-gradient(90deg, var(--color-rojo-2), var(--color-rojo), var(--color-rojo-2));
+    border-radius: 10cap;
+    padding-left: 20px;
+    padding: auto;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+a{
+    color: var(--color-crema);
+    padding-right: 10px;
+}
+
+body{
+    
+    background: linear-gradient(180deg, var(--color-verde), var(--color-verde-2));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+footer{
+    background-color: #002b16;
+}
+
