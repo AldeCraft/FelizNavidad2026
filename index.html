@@ -6,45 +6,193 @@
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="description" content="Te deseo una Feliz Navidad y un próspero Año Nuevo.">
         <meta name="author" content="Aldebarán de Jésús Rojas Turrent">
-        <meta name="theme-color" content="#123524">
+        <meta name="theme-color" content="#123b2a">
         <meta property="og:type" content="website">
         <meta property="og:title" content="¡Feliz Navidad y Prospero Año Nuevo!">
         <meta property="og:description" content="Mis mejores deseos para ti y tu familia.">
-        <meta property="og:image" content="https://tudominio.com/assets/navidad.jpg">
-        
         <meta property="og:image" content="img/banner.jpg">
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <meta property="og:image:type" content="image/jpeg">
         <meta property="og:locale" content="es_MX">
-        <title>¡Feliz Navidad y Prospero Año Nuevo!</title>
+        <title>¡Feliz Navidad y Próspero Año Nuevo!</title>
         <link rel="icon" href="favicon.png">
         <link rel="stylesheet" href="style.css">
     </head>
-    <body>
+    
+
+<body>
+    
+    <br><br><br>
         <header>
             <nav>
                 
-                <!-- <img src="img/CapybaraNavideño_favicon2.png" width="30"> -->
-                <a href="#">Encabezado</a>
-                <a href="">Cuerpo</a>
-                <a href="">PiePágina</a>
+                <div class="marquee-bar" aria-label="Avisos">
+                    <div class="marquee-track">
+                        <span>¡Feliz Navidad y Próspero Año Nuevo a Todas y Todos :D!</span>
+                        <span>¡Feliz Navidad y Próspero Año Nuevo a Todas y Todos :D!</span>
+                        <span>¡Feliz Navidad y Próspero Año Nuevo a Todas y Todos :D!</span>
+                    </div>
+                </div>
+                
             </nav>
-        </header>
-        
-        
+            
+        </header>        
+    
+
+    <div class="contenedor">
+        <h1>De Parte de: <br> <strong> Aldebarán de Jesús Rojas Turrent </strong> </h1>
         
         <div align="center">
+        <img src="img/REGALO1.png" width="70">
+        <img src="img/ARBOL.png" width="200">
+        <img src="img/REGALO2.png" width="70">
         <h1>Feliz Navidad a todos!</h1>
+                
+        <audio controls>
+            <source src="musiquita.mp3" type="audio/mpeg" />
+            <p>
+                Tu navegador no soporta audio HTML. Puedes
+                <a href="cancion.mp3" download="cancion.mp3">descargar el MP3</a>.
+            </p>
+        </audio>
         </div>
         
-        
-        
-        <footer>
-            <div align="center">
-                <p style="color: white;">Dada de alta con <span><b><img src="">Github </span> </b></p>
+        <br><br><br>
+
+        <h1>🎄 Crea tu carta navideña 🎄</h1>
+
+        <!-- FORMULARIO -->
+        <section class="formulario">
+
+            <h2>Personaliza tu carta</h2>
+
+            <label for="de">De:</label>
+            <input
+                type="text"
+                id="de"
+                placeholder="Tu nombre"
+            >
+
+            <label for="para">Para ti:</label>
+            <input
+                type="text"
+                id="para"
+                placeholder="Nombre de quien recibirá la carta"
+            >
+
+            <label for="mensajeInput">Tu mensaje (opcional):</label>
+            <textarea
+                id="mensajeInput"
+                placeholder="Escribe aquí tus buenos deseos..."
+            ></textarea>
+
+            <label for="imagenInput">Tu dibujo o ilustración:</label>
+            <input
+                type="file"
+                id="imagenInput"
+                accept="image/*"
+            >
+
+        </section>
+
+        <!-- CARTA -->
+        <article class="carta" id="carta">
+
+            <div class="decoracion">✦ ❄ ✦ ❄ ✦</div>
+
+            <p class="subtitulo">Una felicitación especial para ti</p>
+
+            <h2 class="titulo">
+                ¡Feliz Navidad<br>
+                y Próspero Año Nuevo!
+            </h2>
+
+            <div class="decoracion">❄ ✧ ❄</div>
+
+            <div class="nombres">
+
+                <div>
+                    <strong>DE:</strong>
+                    <span id="nombreDe">Tu nombre</span>
+                </div>
+
+                <div>
+                    <strong>PARA TI:</strong>
+                    <span id="nombrePara">Alguien especial</span>
+                </div>
+
             </div>
-        </footer>
-    </body>
+
+            <p class="mensaje" id="mensaje">
+                Que esta Navidad esté llena de alegría,
+                amor y momentos inolvidables.
+            </p>
+
+            <img
+                id="dibujo"
+                class="dibujo"
+                alt="Ilustración navideña personal"
+                hidden
+            >
+
+            <p class="despedida">
+                Con mucho cariño, ¡mis mejores deseos!
+            </p>
+
+            <p class="firma" id="firma">
+                🎁 ¡Felices fiestas! 🎁
+            </p>
+
+            <div class="decoracion">✦ ❄ ✦ ❄ ✦</div>
+
+        </article>
+
+        <!-- BOTONES -->
+        <div class="botones">
+
+            <button onclick="window.print()">
+                🖨️ Imprimir / Guardar PDF
+            </button>
+
+            <button class="secundario" onclick="compartir()">
+                🔗 Compartir carta
+            </button>
+
+        </div>
+
+    </div>
+        
+        
+    <script src="script.js" defer></script>
+    <script src="nieve.js" defer></script>
+    
+    <div id="contenedor">
+    <img id="icono" src="img/CapybaraNavideño.png" alt="icono">
+    <div id="mensajes">¡Feliz Navidad y Prospero Año Nuevo!<br>- Aldebarán</div>
+    </div>
+    
+    <br><br><br><br>
+    <div align="center">
+        <img src="img/LetrasFelizNavidad.png" width="50%">
+    
+        <br><br>
+        
+        <a href="https://github.com/AldeCraft/FelizNavidad2026" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="40">
+        </a>
+    
+        </a>
+        <a href="https://ko-fi.com/alderojasturrent" target="_blank">
+            <img src="https://avatars.githubusercontent.com/u/58597177?s=200&v=4" width="40">
+        </a>
+    </div>
+    
+
+    
+</body>
+    
+    
+    
     
 </html>

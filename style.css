@@ -13,10 +13,16 @@ nav{
     color: var(--color-crema);
     background: linear-gradient(90deg, var(--color-rojo-2), var(--color-rojo), var(--color-rojo-2));
     border-radius: 10cap;
-    padding-left: 20px;
+    
     padding: auto;
-    margin-left: 20px;
-    margin-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    z-index: 1000;
+    
+    position: fixed;
+    top: 20px;
+    right: 25%;
+    width: 50%;
 }
 
 a{
@@ -24,15 +30,349 @@ a{
     padding-right: 10px;
 }
 
-body{
-    
-    background: linear-gradient(180deg, var(--color-verde), var(--color-verde-2));
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    font-family: "Helvetica Neue", Arial, sans-serif;
-}
 
 footer{
     background-color: #002b16;
 }
 
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    
+    
+    background-image: 
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(15, 23, 42, 0.85)),
+        url("img/TILEMAP.png");
+        background-repeat: no-repeat, repeat;
+        background-size: cover, 320px 320px;
+        background-position: center, top left;
+        background-attachment: fixed, scroll;
+        image-rendering: pixelated;
+    /*
+    background: linear-gradient(180deg, var(--color-verde), var(--color-verde-2));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    */
+}
+
+.contenedor {
+    max-width: 850px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #f5dfaa;
+    margin-bottom: 25px;
+}
+
+/* FORMULARIO */
+
+.formulario {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    font-family: Arial, sans-serif;
+}
+
+.formulario h2 {
+    margin-top: 0;
+    color: #174d36;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+input[type="file"] {
+    border: none;
+    padding-left: 0;
+}
+
+/* CARTA */
+
+.carta {
+    position: relative;
+    overflow: hidden;
+    background: #fffaf0;
+    border: 9px double #b38b45;
+    border-radius: 5px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 10px 35px #0005;
+}
+
+.decoracion {
+    color: #b38b45;
+    font-size: 25px;
+    letter-spacing: 8px;
+}
+
+.titulo {
+    color: #a12525;
+    font-size: clamp(30px, 6vw, 48px);
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+.subtitulo {
+    color: #174d36;
+    font-size: 19px;
+}
+
+.nombres {
+    margin: 35px auto;
+    max-width: 450px;
+    text-align: left;
+    line-height: 2;
+    color: #174d36;
+    font-size: 18px;
+}
+
+.mensaje {
+    white-space: pre-wrap;
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 30px auto;
+    max-width: 550px;
+    color: #494039;
+}
+
+.dibujo {
+    display: block;
+    max-width: 220px;
+    max-height: 220px;
+    object-fit: contain;
+    margin: 25px auto;
+}
+
+.despedida {
+    color: #a12525;
+    font-size: 20px;
+    font-style: italic;
+    margin-top: 35px;
+}
+
+.firma {
+    color: #174d36;
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+button {
+    background: #b38b45;
+    border: none;
+    border-radius: 7px;
+    padding: 13px 22px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #916b2d;
+}
+
+.secundario {
+    background: #286044;
+}
+
+@media (max-width: 500px) {
+    .carta {
+        padding: 30px 17px;
+    }
+
+    .nombres {
+        font-size: 16px;
+    }
+}
+
+/* IMPRESIÓN */
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    h1, .formulario, .botones {
+        display: none !important;
+    }
+    
+    header {
+        display: none;
+    }
+    
+    .contenedor {
+        max-width: none;
+    }
+
+    .carta {
+        box-shadow: none;
+        min-height: 95vh;
+        border: 8px double #b38b45;
+        break-inside: avoid;
+    }
+    
+    img, nav, a, br, audio, .snowflake {
+        display: none;
+    }
+    
+}
+
+
+
+
+
+/* Imagen */
+#icono {
+    opacity: 0.1;
+    width: 100px;
+    cursor: pointer;
+    transition: transform 0.1s;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 120px;
+    z-index: 1000;
+    image-rendering: pixelated;
+    
+    
+    -webkit-user-drag: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+/* Animación de temblor */
+@keyframes shake {
+    0% { transform: translate(0, 0) rotate(0deg); }
+    25% { transform: translate(2px, -2px) rotate(-2deg); }
+    50% { transform: translate(-2px, 2px) rotate(2deg); }
+    75% { transform: translate(2px, 2px) rotate(-2deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+}
+
+/* Mensaje oculto */
+#mensajes {
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 20px;
+    font-family: Arial;
+    font-weight: bold;
+    color: rgb(196, 196, 196);
+    padding: 8px 12px;
+    border-radius: 8px;
+    
+    position: fixed;
+    bottom: 35px;
+    left: 120px;
+    width: 70;
+    z-index: 1000;
+    
+}
+
+/* Mostrar mensaje y temblor al hover */
+#contenedor:hover #icono {
+    animation: shake 0.2s infinite;
+}
+
+#contenedor:hover #mensajes {
+    opacity: 1;
+}
+
+#contenedor:hover #icono {
+    opacity: 1;
+}
+
+
+
+    
+
+    
+.marquee-bar {
+  overflow: hidden;
+
+  color: #f9fafb;
+  padding: 6px 0;
+  white-space: nowrap;
+}
+
+.marquee-track {
+  display: inline-flex;
+  gap: 3rem;
+  animation: desplazar 14s linear infinite;
+}
+
+.marquee-bar:hover .marquee-track {
+  animation-play-state: paused; /* Pausa al pasar el cursor */
+}
+
+@keyframes desplazar {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+
+
+
+.snowflake {
+    position: fixed;
+    top: -20px;
+    color: #fff;
+    pointer-events: none;
+    user-select: none;
+    z-index: 9999;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+    transform: translateY(105vh) translateX(40px);
+    opacity: 0.9;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .snowflake {
+    display: none;
+    }
+}
