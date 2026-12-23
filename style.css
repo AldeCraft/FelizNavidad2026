@@ -210,13 +210,59 @@ button:hover {
     background: #286044;
 }
 
-@media (max-width: 500px) {
-    .carta {
-        padding: 30px 17px;
+@media (max-width: 600px) {
+    body {
+        padding: 15px 12px;
+        font-size: 14px;
     }
 
-    .nombres {
-        font-size: 16px;
+    body > br {
+        display: none;
+    }
+
+    header {
+        height: 55px;
+    }
+
+    nav {
+        top: 10px;
+        right: 4%;
+        width: 92%;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        font-size: 14px;
+    }
+
+    h1 { font-size: 22px; margin-bottom: 16px; }
+    h2 { font-size: 19px; }
+
+    .adornos {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .adornos img { width: 18vw; }
+    .adornos img:nth-child(2) { width: 40vw; }
+
+    audio { max-width: 100%; }
+
+    .formulario { padding: 18px; }
+    input, textarea { font-size: 16px; } /* evita el zoom automático en iPhone */
+
+    .titulo { font-size: 26px; }
+    .subtitulo, .despedida { font-size: 16px; }
+    .mensaje, .firma { font-size: 15px; }
+    .decoracion { font-size: 18px; letter-spacing: 5px; }
+
+    #icono { width: 70px; }
+    #mensajes {
+        font-size: 14px;
+        left: 75px;
+        right: 10px;
+        bottom: 15px;
+        pointer-events: none;
     }
 }
 
