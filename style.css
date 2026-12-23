@@ -247,7 +247,7 @@ button:hover {
         break-inside: avoid;
     }
     
-    img, nav, a, br, audio, .snowflake {
+    img, nav, a, br, audio, .snowflake, #kofi-widget {
         display: none;
     }
     
